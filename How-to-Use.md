@@ -1,4 +1,6 @@
 ## Android Debug Bridge (ADB)
-First you will need to get [ADB](http://forum.xda-developers.com/showthread.php?p=48915118#post48915118) by clicking the link and following the instructions. You want to install **ADB** and the **drivers** using this tool.
+First you will need to get [ADB](http://forum.xda-developers.com/showthread.php?p=48915118#post48915118) by clicking the link and following the instructions. You want to install **ADB** and the **drivers** using this tool. Make sure that your device is successfully installed by running the command `adb devices` in the command line (Windows Key + R and type in `cmd`) with your Android device connected. 
 ## Enable Android Debugging
 Next you will need to enable debugging on your Android device. This can be done by going into `Settings` then `Developer options`. If you do not have the `Developer options` setting in your `Settings menu` then go to `About phone` and tap `Build number` until it unlocks the `Developer options` setting.
+## Get the Program
+[Download](https://github.com/atai92/iTunes-Android-Sync/archive/master.zip) the program with source code and navigate to the `iTunes Android Sync/bin/Release` folder to run the program `iTunes Android Sync.exe`. Clicking `Forward Sync` will sync all files from the directory specified on your PC to the directory specified on your Android device. Checking the `Sync Playlists` check box  will create iTunes playlists from the specified iTunes Library file and copy it over to your device when you `Forward Sync`.
